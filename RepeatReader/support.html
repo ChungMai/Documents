@@ -383,7 +383,7 @@
 
   <div class="wrap">
     <h1>Support</h1>
-    <p class="tagline">Repeat Reader: Listen & Vocab — read in English or Chinese, immerse your ear with Repeat, and learn the vocabulary you hear.</p>
+    <p class="tagline">Repeat Reader: Listen & Vocab — read in English, Chinese or Japanese, immerse your ear with Repeat, and learn the vocabulary you hear.</p>
 
     <div class="contact">
       <div>
@@ -414,6 +414,8 @@
               <li><a href="#playback">Playback</a></li>
               <li><a href="#repeat">Repeat</a></li>
               <li><a href="#save-settings">Save &amp; Settings</a></li>
+              <li><a href="#page-settings">Page settings</a></li>
+              <li><a href="#export">Export audio &amp; video</a></li>
             </ul>
           </li>
           <li>
@@ -431,10 +433,12 @@
               <li><a href="#vocab-daily-review">Daily Review</a></li>
               <li><a href="#vocab-quiz">Listen &amp; Type quiz</a></li>
               <li><a href="#vocab-progress">Progress &amp; Streak</a></li>
+              <li><a href="#vocab-share">Share</a></li>
+              <li><a href="#vocab-widget">Home Screen widget</a></li>
             </ul>
           </li>
           <li>
-            <a href="#earn-coins"><svg class="icon" aria-hidden="true"><use href="#i-coin"/></svg>Earn Coins</a>
+            <a href="#earn-coins"><svg class="icon" aria-hidden="true"><use href="#i-coin"/></svg>Coins</a>
             <ul>
               <li><a href="#coins-how">How coins work</a></li>
               <li><a href="#coins-earn">Earning more</a></li>
@@ -453,6 +457,7 @@
             <ul>
               <li><a href="#more-guide">User Guide</a></li>
               <li><a href="#more-voice">Voice Setting</a></li>
+              <li><a href="#more-backup">Backup &amp; Restore</a></li>
               <li><a href="#more-rate">Rate the App</a></li>
               <li><a href="#more-legal">Terms &amp; Privacy</a></li>
             </ul>
@@ -480,6 +485,14 @@
               <div class="row-content">
                 <strong>Remove the document</strong>
                 <p>Tap the X next to the document's name to clear it and start over. If it isn't saved to your Library yet, this loses it for good, so you'll be asked to confirm.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-info"/></svg>
+              <div class="row-content">
+                <strong>Document language</strong>
+                <p>Each document has its own language (English, Chinese or Japanese). It's detected for you; check it and change it if it's wrong. Japanese vertical text and furigana are recognized when scanning.</p>
               </div>
             </div>
           </section>
@@ -514,7 +527,6 @@
 
           <section id="playback">
             <h3>Playback</h3>
-
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-play"/></svg>
               <div class="row-content">
@@ -535,7 +547,15 @@
               <span class="icon-badge"><svg class="icon icon-accent"><use href="#i-refresh"/></svg></span>
               <div class="row-content">
                 <strong>Resynthesize audio</strong>
-                <p>If a page's audio ever comes out with a distorted voice, this regenerates it from scratch for just that page — free, and it doesn't cost a coin.</p>
+                <p>If a page's audio comes out distorted, this generates it again. You can redo the whole page or pick just the parts that sound wrong. It's free and doesn't cost a coin.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-tag"/></svg>
+              <div class="row-content">
+                <strong>Translate a page</strong>
+                <p>Tap the translate icon near the playback controls to see the current page translated. Pick the target language at the top; your choice is also used for Vocabulary meanings.</p>
               </div>
             </div>
           </section>
@@ -554,12 +574,11 @@
 
           <section id="save-settings">
             <h3>Save &amp; Settings</h3>
-
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-save"/></svg>
               <div class="row-content">
                 <strong>Save to Library</strong>
-                <p>Saves the document on screen — including any edits — so you can come back to it later from the Library tab.</p>
+                <p>The Save button below the document title saves what's on screen, including your edits, so you can reopen it later from the Document tab.</p>
               </div>
             </div>
 
@@ -567,7 +586,15 @@
               <svg class="icon icon-accent"><use href="#i-sliders"/></svg>
               <div class="row-content">
                 <strong>Voice Setting</strong>
-                <p>Choose your reading language — English or Chinese — plus the voice, tone, and reading speed. Changing one plays a short preview automatically so you can hear it before committing.</p>
+                <p>The Voice button in the same row lets you pick the reading language (English, Chinese Simplified or Japanese), voice, tone and speed (0.6× to 1.4×). Changing one plays a short preview; tap Save to keep it.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-refresh"/></svg>
+              <div class="row-content">
+                <strong>Voice downloads</strong>
+                <p>A language's voice is downloaded the first time you use it (up to about 600 MB, Wi-Fi recommended). If the download keeps failing, you can read with the backup voice; the app tries the download again each time it opens.</p>
               </div>
             </div>
 
@@ -575,7 +602,69 @@
               <svg class="icon icon-accent"><use href="#i-coin"/></svg>
               <div class="row-content">
                 <strong>Coins</strong>
-                <p>Each read costs coins, shown in the top corner. Visit Earn Coins to top up, or watch an ad when you run out.</p>
+                <p>Each read or Repeat pass costs 1 coin, shown in the top corner. Top up on the Coins &amp; Pro tab, or go Pro to read without coins.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="page-settings">
+            <h3>Page settings</h3>
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-x-circle"/></svg>
+              <div class="row-content">
+                <strong>Skip parts of a page</strong>
+                <p>With the page image showing, draw around areas or strike through text that the voice shouldn't read. You can move or remove an area afterwards.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-pencil"/></svg>
+              <div class="row-content">
+                <strong>Add data source</strong>
+                <p>Add a short source (up to 50 characters) that is read at the end of the page.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-info"/></svg>
+              <div class="row-content">
+                <strong>Reading style for tables</strong>
+                <p>Read a table down each column or across each row. Stop playback before changing page settings.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="export">
+            <h3>Export audio &amp; video (Pro Yearly)</h3>
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-save"/></svg>
+              <div class="row-content">
+                <strong>What you can export</strong>
+                <p>Tap Export below the document title. Choose Audio (one M4A file) or Video (an MP4 with the sentence being read marked), for this page or the whole story, with an adjustable pause between pages. Pages without audio yet can be created with Synthesize &amp; Export.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-play"/></svg>
+              <div class="row-content">
+                <strong>Video settings</strong>
+                <p>Pick the frame (9:16 for Reels, TikTok and Shorts, 16:9 for YouTube, 1:1 for Facebook), zoom (full page, fit text, paragraph or sentence), marking (highlight, underline, word by word or none), background and an animated effect. Smaller animated scenes can be dragged on the preview and resized. Effects make the export slower and the file larger.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-info"/></svg>
+              <div class="row-content">
+                <strong>Subtitles</strong>
+                <p>Turn on Subtitle file (.srt) to also get subtitles timed to the sound. Export uses the voice each page was synthesized with; to change it, resynthesize the pages first.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-save"/></svg>
+              <div class="row-content">
+                <strong>Keep your file</strong>
+                <p>Preview the result (tap Watch to see a video full screen) and rename it if you like. Save it to Files or share it before closing the export screen; otherwise it is deleted to free up space.</p>
               </div>
             </div>
           </section>
@@ -589,7 +678,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-book-open"/></svg>
               <div class="row-content">
-                <p>The Library tab lists every document you've saved from the Reader, with a cover thumbnail, a text preview, and the page count or character count plus the date it was saved. Tap any item to reopen it in the Reader.</p>
+                <p>The Document tab lists every document you've saved, with a cover thumbnail, a text preview, and the page or character count plus the date saved. Tap any item to reopen it.</p>
               </div>
             </div>
           </section>
@@ -613,8 +702,24 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-save"/></svg>
               <div class="row-content">
-                <strong>Add to Vocabulary</strong>
-                <p>From the Reader, tap "Add to Vocabulary" to select text: tap a single word, or drag across a run of words to save a phrase or sentence instead. Each word or phrase you pick shows its translation before you save it.</p>
+                <strong>From the Reader</strong>
+                <p>Tap Vocabulary below the document title, then tap a word or drag across several to pick a phrase or sentence, and save it into a new or existing list.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-pencil"/></svg>
+              <div class="row-content">
+                <strong>Add or import your own</strong>
+                <p>On the Vocabulary tab, type a word yourself (with an optional meaning and example sentence), or use New to scan a document or pick a photo and choose words from it, or import an Excel/CSV file. Inside a list you can also scan or photograph a table of words.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-info"/></svg>
+              <div class="row-content">
+                <strong>Meaning &amp; pronunciation</strong>
+                <p>Tap a word in a list to see its meaning and pronunciation (IPA for English, Pinyin for Chinese). Editing a saved word updates both.</p>
               </div>
             </div>
 
@@ -622,7 +727,7 @@
               <svg class="icon icon-accent"><use href="#i-tag"/></svg>
               <div class="row-content">
                 <strong>Translation language</strong>
-                <p>The "Translate to" menu at the top of the Vocabulary tab sets which language meanings are translated into — independent of the language you're reading in.</p>
+                <p>The translation menu at the top of the Vocabulary tab sets which language meanings are translated into, independent of the language you're reading in.</p>
               </div>
             </div>
           </section>
@@ -632,7 +737,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-doc-text"/></svg>
               <div class="row-content">
-                <p>Each "Add to Vocabulary" session becomes one list on the Vocabulary tab. Swipe a list to rename or delete it; tap it to see the words and phrases saved inside.</p>
+                <p>The Vocabulary tab shows every list you've saved. Swipe a list to rename or delete it; tap it to see its words, play them one by one or all together, and add more.</p>
               </div>
             </div>
           </section>
@@ -642,7 +747,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-repeat"/></svg>
               <div class="row-content">
-                <p>A flashcard-style review queued by spaced repetition (SM-2) — new words and words due for review are surfaced right before you'd otherwise forget them, so practice stays short and focused instead of rereading everything you've ever saved.</p>
+                <p>The Daily Review card gathers the words due today from every list, using spaced repetition (SM-2): a word plays aloud, you type what you heard, and it is rescheduled. Missed words get one retry in the same session. Each session costs 1 coin unless you're Pro.</p>
               </div>
             </div>
           </section>
@@ -652,7 +757,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-play"/></svg>
               <div class="row-content">
-                <p>A second, listening-focused review mode: a saved word or phrase plays aloud — never shown on screen — and you type what you heard. It's a way to test recall by ear, not just by sight.</p>
+                <p>Inside a list, tap Review this list: each word plays once in random order and you type what you hear. Words and lists you answer correctly without a hint are marked Done.</p>
               </div>
             </div>
           </section>
@@ -662,21 +767,41 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-seal-check"/></svg>
               <div class="row-content">
-                <p>Tracks your daily review streak, how many words you've mastered, and a breakdown of where your saved words stand in the SM-2 schedule.</p>
+                <p>The Progress &amp; Streak card shows your review streak, words due today, reviews this week and words mastered (three correct reviews in a row).</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="vocab-share">
+            <h3>Share</h3>
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-save"/></svg>
+              <div class="row-content">
+                <p>Open a list and tap Share to send the vocabulary as a CSV file, or your learning progress as a PDF.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="vocab-widget">
+            <h3>Home Screen widget</h3>
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-info"/></svg>
+              <div class="row-content">
+                <p>The small widget shows your streak and the words due today. The medium and large widgets show your newest list not yet marked as learned, one word at a time with pronunciation, meaning and example. Use the arrows to move through words, tap Learned to go to the next list, or tap the widget to open Daily Review.</p>
               </div>
             </div>
           </section>
         </section>
 
         <section id="earn-coins">
-          <h2 class="section-title"><svg class="icon icon-accent" aria-hidden="true"><use href="#i-coin"/></svg>Earn Coins</h2>
+          <h2 class="section-title"><svg class="icon icon-accent" aria-hidden="true"><use href="#i-coin"/></svg>Coins</h2>
 
           <section id="coins-how">
             <h3>How coins work</h3>
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-info"/></svg>
               <div class="row-content">
-                <p>Coins pay for reading. Each read or repeat costs a small number of coins, and your balance is always shown at the top of the Earn Coins screen. Pro subscribers don't spend coins at all — reading is unlimited.</p>
+                <p>New users start with 50 coins. Each read or Repeat pass costs 1 coin, and each review session costs 1 coin. Playing a single saved word, Resynthesize, voice previews, translating and saving words are free. Pro subscribers don't use coins.</p>
               </div>
             </div>
           </section>
@@ -686,8 +811,8 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-play-rect"/></svg>
               <div class="row-content">
-                <p>Tap "Watch an ad" and watch it to the end to receive coins immediately. If no ad is ready, wait a moment for one to load, or switch to a Pro subscription to remove the need for coins entirely.</p>
-                <p>Tip: watch a few ads ahead of time when you have a moment, so reading won't get interrupted later.</p>
+                <p>On the Coins &amp; Pro tab, tap "Watch an ad" and watch it to the end to receive 10 coins. If no ad is ready, wait a moment for one to load.</p>
+                <p>Tip: watch a few ads ahead of time, so reading won't get interrupted later.</p>
               </div>
             </div>
           </section>
@@ -701,7 +826,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-tag"/></svg>
               <div class="row-content">
-                <p>Pro is offered as a Monthly ($1.99/month) or Yearly ($17.99/year) subscription. Both remove the coin cost; Pro Yearly also unlocks exporting audio to a file. Pick a plan on the Pro screen and tap Subscribe; the price shown for your region is confirmed by the App Store before you're charged.</p>
+                <p>Pro is offered as a Monthly ($1.99/month) or Yearly ($17.99/year) subscription. Both remove the coin cost; Pro Yearly also unlocks audio and video export. New subscribers may see an introductory offer. You can upgrade from Monthly to Yearly inside the app. The App Store confirms the price for your region before you're charged.</p>
               </div>
             </div>
           </section>
@@ -721,7 +846,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-restore"/></svg>
               <div class="row-content">
-                <p>Already subscribed on another device? Open the Pro screen and tap Restore Purchases to bring your subscription back on this one.</p>
+                <p>Already subscribed on another device? Open the Coins &amp; Pro tab and tap Restore Purchases.</p>
               </div>
             </div>
           </section>
@@ -735,7 +860,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-help"/></svg>
               <div class="row-content">
-                <p>An in-app walkthrough of every control on the Reader screen, grouped the same way they're laid out on screen.</p>
+                <p>An in-app walkthrough of the tabs and controls.</p>
               </div>
             </div>
           </section>
@@ -745,7 +870,17 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-sliders"/></svg>
               <div class="row-content">
-                <p>Also reachable from here — the same voice, tone, and speed controls described under Reader › Save &amp; Settings.</p>
+                <p>The same voice, tone and speed controls described under Reader › Save &amp; Settings.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="more-backup">
+            <h3>Backup &amp; Restore</h3>
+            <div class="row">
+              <svg class="icon icon-accent"><use href="#i-refresh"/></svg>
+              <div class="row-content">
+                <p>Create a backup file of your documents, words and settings, then keep or share it. Restoring adds what the device doesn't have yet; nothing already there is replaced or deleted.</p>
               </div>
             </div>
           </section>
@@ -765,7 +900,7 @@
             <div class="row">
               <svg class="icon icon-accent"><use href="#i-doc-text"/></svg>
               <div class="row-content">
-                <p>Links to the <a href="./terms.html">Terms of Use</a> and <a href="./privacy.html">Privacy Policy</a>, plus the app's current version and build number.</p>
+                <p>Links to the <a href="./terms.html">Terms of Use</a> and <a href="./privacy.html">Privacy Policy</a>, plus Ad Privacy Choices, Open Source Licenses and the app's version and build number. Contact Support is here too.</p>
               </div>
             </div>
           </section>
@@ -774,7 +909,7 @@
     </div>
 
     <footer>
-      <p>Still stuck? Email <a href="mailto:maihuuchung@gmail.com">maihuuchung@gmail.com</a> and include your app version, found under More.</p>
+      <p>Still stuck? Email <a href="mailto:maihuuchung@gmail.com">maihuuchung@gmail.com</a> and include your app version, found under More. Repeat Reader requires iOS 17 or later on iPhone or iPad.</p>
     </footer>
   </div>
 </body>

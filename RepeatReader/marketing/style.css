@@ -37,17 +37,33 @@
     nav ul a:hover { color: var(--ink); }
     
 
+    select.lang { font: inherit; font-size: .9rem; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: #14161f; flex: 0 0 auto; }
+
     /* ---------- hero ---------- */
     .hero { background: var(--grad); color: #fff; padding: 72px 0 0; overflow: hidden; }
-    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: end; }
+    .hero-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px; align-items: end; }
     .hero h1 { font-size: clamp(2.3rem, 6vw, 4rem); }
     .hero p.sub { font-size: 1.25rem; margin-top: 20px; opacity: .93; max-width: 36ch; }
     .hero .icon { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,.25); margin-bottom: 26px; }
     .pillars { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 40px; }
     .pill { background: rgba(255,255,255,.17); border: 1px solid rgba(255,255,255,.3); padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: .95rem; }
+    .hero .title-row { display: flex; align-items: center; gap: 18px; font-size: clamp(2rem, 3.4vw, 3.8rem); }
+    .hero .title-row .icon { margin: 0; flex: 0 0 auto; width: 2.3em; height: 2.3em; border-radius: .54em; }
+    .hero .title-row h1 { font-size: 1em; }
+    @media (max-width: 860px) {
+      .hero .title-row { gap: 12px; font-size: clamp(1.6rem, 7.2vw, 3rem); }
+    }
     .hero-phones { display: flex; justify-content: center; gap: 14px; align-items: flex-end; }
     .hero-phones .phone:nth-child(1) { transform: translateY(40px) scale(.9); transform-origin: bottom; }
     .hero-phones .phone:nth-child(2) { transform: translateY(0); }
+    .hero-phones .phone:nth-child(3) { display: block; transform: translateY(40px) scale(.9); transform-origin: bottom; }
+    /* wide screens: let the hero use the space and grow the three phones */
+    @media (min-width: 1101px) {
+      .hero .wrap { max-width: min(1600px, 94vw); }
+      .hero-grid { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+      .hero-phones { gap: 22px; }
+      .hero-phones .phone { max-width: 350px; min-width: 0; }
+    }
     @media (max-width: 860px) {
       .hero-grid { grid-template-columns: 1fr; }
       .hero-phones .phone:nth-child(1) { display: none; }
